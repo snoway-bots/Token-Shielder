@@ -85,8 +85,6 @@ Vous n'en avez pas besoin : le bouton **Reset Token** du portail développeur fa
 
 ## 🔒 Protéger son token
 
-- Le garder dans un fichier `.env`, jamais directement dans le code
-- Ajouter ce fichier au `.gitignore` avant le premier commit
 - Ne jamais le partager, même avec une personne qui se présente comme membre du support Discord
 - Le réinitialiser au moindre doute
 
